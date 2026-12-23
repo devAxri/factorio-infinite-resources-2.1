@@ -1,3 +1,16 @@
+## How to install
+
+1. On this GitHub page, click **Code** > **Download ZIP**.
+2. Rename the downloaded file to exactly `sonaxaton-infinite-resources_0.4.10.zip` (no need to unzip it).
+3. Move it to your Factorio mods folder:
+   - Windows: `%appdata%\Factorio\mods`
+   - Linux: `~/.factorio/mods`
+   - macOS: `~/Library/Application Support/factorio/mods`
+4. Delete any older `sonaxaton-infinite-resources` zip from that folder.
+5. Start Factorio 2.1 and check that **Infinite Resources** is enabled under **Mods**.
+
+The file name must match the `name` and `version` in `info.json`, or Factorio won't load the mod.
+
 # Infinite Resources
 
 This is a mod for the game [Factorio](https://www.factorio.com/). It can be downloaded from the [Factorio Mod Portal](https://mods.factorio.com/mod/sonaxaton-infinite-resources).
